@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_KBa7Ag4(ClO)8
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   12.23992931
+_cell_length_b   12.24027794
+_cell_length_c   9.01367438
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.86243496
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   KBa7Ag4(ClO)8
+_chemical_formula_sum   'K2 Ba14 Ag8 Cl16 O16'
+_cell_volume   1270.09432152
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  2  0.30732044  0.00000000  0.23231872  1
+  Ba  Ba1  4  0.05504641  0.24966237  0.22390204  1
+  Ba  Ba2  4  0.44182471  0.24949741  0.77111034  1
+  Ba  Ba3  2  0.19344470  0.50000000  0.77917451  1
+  Ba  Ba4  2  0.19649561  0.00000000  0.78913949  1
+  Ba  Ba5  2  0.30660050  0.50000000  0.22890209  1
+  Ag  Ag6  4  0.24951007  0.24883850  0.00202915  1
+  Ag  Ag7  2  0.00081159  0.00000000  0.00198018  1
+  Ag  Ag8  2  0.49828717  0.00000000  0.00252173  1
+  Cl  Cl9  4  0.15833324  0.25193578  0.63706914  1
+  Cl  Cl10  4  0.33996011  0.25328623  0.36343218  1
+  Cl  Cl11  2  0.08645651  0.00000000  0.36285233  1
+  Cl  Cl12  2  0.09296772  0.50000000  0.36241291  1
+  Cl  Cl13  2  0.40682922  0.50000000  0.63914251  1
+  Cl  Cl14  2  0.41127222  0.00000000  0.64139276  1
+  O  O15  4  0.11592098  0.13003419  0.98617614  1
+  O  O16  4  0.12592774  0.37564213  0.00344942  1
+  O  O17  4  0.37391422  0.37576460  0.00377878  1
+  O  O18  4  0.37514064  0.13001224  0.98653083  1

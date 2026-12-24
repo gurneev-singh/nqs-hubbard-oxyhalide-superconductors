@@ -1,0 +1,92 @@
+stage_group,seed_or_id,formula,prior_art,active_el,e_hull_eV_at,gamma_THz,supercell_deg,swap_meV,n_EF,active_d_pct,ligand_p_pct,dp_gap_eV,t_eV,tp_over_t,tz_over_t,U_hp_eV,U_eff_eV,U_over_t,U_source,score_meV,vs_Hg1201_pct,in_dome,notes
+1_DFT_hp_confirmed,ba2srag2clo2,Ba2SrAg2(ClO2)2,0_prior_art_candidate,Ag,0.0059,0.857,,,2,37.3,56.9,-1.109,0.503,-0.051,0.001,8.2282,2.8323,5.63,hp_scaled_vs_hg1201,7.083,143.6,True,"2-layer pure Cl-; t_perp/t=0.231, split=0.000 eV; inside Stage 5a target dome"
+1_DFT_hp_confirmed,cscaago2f,CsCaAgO2F,0_prior_art_candidate,Ag,0.0412,1.056,,,1,35.9,59.3,-0.366,0.468,-0.178,0.001,8.0384,2.767,5.91,hp_scaled_vs_hg1201,6.63,134.4,True,1-layer pyramid oxyfluoride; inside Stage 5a target dome
+1_DFT_hp_confirmed,ba2ago2cl2,Ba2Ag(ClO)2,known_or_mp,Ag,0.0,1.692,,,1,,,,0.5,-0.009,0.018,7.7256,2.659,5.3186,hp_scaled_vs_hg1201(2x2x1),6.523,132.2,True,DOME_OK
+1_DFT_hp_confirmed,basragbro2,BaSrAg(BrO)2,0_prior_art_candidate,Ag,0.0,1.68,,,1,35.0,58.1,-0.905,0.482,-0.037,0.037,7.6238,2.6243,5.44,hp_scaled_vs_hg1201,6.459,130.9,True,1-layer pure Br-; inside Stage 5a target dome
+1_DFT_hp_confirmed,ba2agbrclo2,Ba2AgBrClO2,0_prior_art_candidate,Ag,0.0,1.53,,,1,36.2,55.7,-0.847,0.55,0.005,0.001,7.6517,2.6339,4.79,hp_scaled_vs_hg1201,5.989,121.4,True,inside Stage 5a target dome
+1_DFT_hp_confirmed,sr2ago2cl2,Sr2Ag(ClO)2,known_or_mp,Ag,0.0029,1.689,,,1,39.3,52.2,-0.467,0.565,-0.015,0.002,7.7032,2.6516,4.69,hp_scaled_vs_hg1201,5.868,119.0,True,inside Stage 5a target dome
+1_DFT_hp_confirmed,sr2ago2f2,Sr2Ag(OF)2,known_or_mp,Ag,0.0057,1.419,,,1,,,,0.602,-0.133,0.0,8.0984,2.788,4.6306,hp_scaled_vs_hg1201(2x2x1),5.819,118.0,True,DOME_OK
+1_DFT_hp_confirmed,ca2cubrclo2,Ca2CuBrClO2,0_prior_art_candidate,Cu,0.0058,2.199,,,1,52.9,41.1,0.957,0.446,-0.105,0.002,9.9535,3.4262,7.68,hp_scaled_vs_hg1201,5.575,113.0,True,inside Stage 5a target dome
+1_DFT_hp_confirmed,basragclo2,BaSrAg(ClO)2,0_prior_art_candidate,Ag,0.0159,1.444,,,1,36.3,57.6,-0.582,0.54,-0.026,0.003,7.1472,2.4602,4.56,hp_scaled_vs_hg1201,5.281,107.1,True,inside Stage 5a target dome
+1_DFT_hp_confirmed,hgba2cuo4,HgBa2CuO4,known_or_mp,Cu,0.0,1.31,,,1,,,,0.43,-0.198,0.004,9.8774,3.4,7.907,hp_ref_anchor(2x2x1),4.933,100.0,True,DOME_OK
+2_DFT_measured,ba2srag2brclo4,Ba2SrAg2BrClO4,0_prior_art_candidate,Ag,0.0,0.823,,,2,37.2,56.6,-1.194,0.508,-0.041,0.001,,2.4,4.72,placeholder_est,5.285,107.1,True,"2-layer bilayer pre-hp.x; t_perp/t=0.221, split=0.033 eV; inside Stage 5a target dome"
+2_DFT_measured,srcacuclo2,SrCaCu(ClO)2,0_prior_art_candidate,Cu,0.0265,2.783,,,1,51.6,42.7,1.075,0.432,-0.114,0.002,,3.4,7.87,placeholder_est,5.24,106.2,True,inside Stage 5a target dome
+2_DFT_measured,ba2srag2bro2,Ba2SrAg2(BrO2)2,0_prior_art_candidate,Ag,0.0,0.784,,,2,36.9,56.5,-1.276,0.514,-0.039,0.002,,2.4,4.67,placeholder_est,5.235,106.1,True,"2-layer bilayer pre-hp.x; t_perp/t=0.221, split=0.000 eV; inside Stage 5a target dome"
+2_DFT_measured,ba2ags2br2,Ba2Ag(SBr)2,0_prior_art_candidate,Ag,0.0059,0.811,,,1,20.0,77.8,-1.447,0.548,0.069,0.003,,2.4,4.38,placeholder_est,5.23,106.0,False,Cautious: 77.8% S-p / 20.0% Ag-d
+2_DFT_measured,ba2agbro2,Ba2Ag(BrO)2,0_prior_art_candidate,Ag,0.0,1.554,,,1,34.0,58.1,-0.989,0.539,0.02,0.001,,2.4,4.45,placeholder_est,5.164,104.7,False,1-layer pre-hp.x; U/t=4.45 at placeholder U=2.4 eV
+2_DFT_measured,sr3ag2bro2,Sr3Ag2(BrO2)2,0_prior_art_candidate,Ag,0.0,0.794,,,2,38.0,53.2,-1.15,0.525,-0.049,0.004,,2.4,4.57,placeholder_est,5.125,103.9,True,"2-layer bilayer pre-hp.x; t_perp/t=0.206, split=0.000 eV; inside Stage 5a target dome"
+2_DFT_measured,sr2cubrclo2,Sr2CuBrClO2,0_prior_art_candidate,Cu,0.0,2.062,,,1,49.1,46.0,0.767,0.411,-0.134,0.002,,3.4,8.27,placeholder_est,4.65,94.3,True,inside Stage 5a target dome
+2_DFT_measured,srcacubrclo2,SrCaCuBrClO2,0_prior_art_candidate,Cu,0.0197,2.089,,,1,51.1,43.3,0.87,0.41,-0.138,0.012,,3.4,8.29,placeholder_est,4.59,93.0,True,inside Stage 5a target dome
+2_DFT_measured,ba2ago2cl2_hole125,Ba2Ag(ClO)2,doped_known_parent,Ag,0.0,1.69,,,1,35.0,52.9,-0.931,0.228,0.828,0.001,,2.4,10.53,placeholder_est,2.25,45.6,False,Explicit q=+0.125 doped check; inspect .wout spread
+3_MACE_step1_doped,ba2ago2cl2_K,KBa7Ag4(ClO)8,0_prior_art_doped,Ag,0.0,1.613,174.9,1884.0,,,,,,,,,,,MACE_28atom_supercell,,,,n=0.875 explicit dopant test; gamma_stable
+3_MACE_step1_doped,ba2ago2cl2_Na,Ba7NaAg4(ClO)8,0_prior_art_doped,Ag,0.0,1.539,176.12,700.7,,,,,,,,,,,MACE_28atom_supercell,,,,n=0.875 explicit dopant test; gamma_stable
+3_MACE_step1_doped,ba2ago2cl2_Rb,RbBa7Ag4(ClO)8,0_prior_art_doped,Ag,0.0,1.562,174.4,2420.6,,,,,,,,,,,MACE_28atom_supercell,,,,n=0.875 explicit dopant test; gamma_stable
+3_MACE_step1_doped,sr2ago2f2_K,KSr7Ag4(OF)8,0_prior_art_doped,Ag,0.0079,1.041,171.8,1709.2,,,,,,,,,,,MACE_28atom_supercell,,,,n=0.875 explicit dopant test; gamma_stable
+3_MACE_step1_doped,sr2ago2f2_Na,NaSr7Ag4(OF)8,0_prior_art_doped,Ag,0.0132,1.294,169.51,1079.3,,,,,,,,,,,MACE_28atom_supercell,,,,n=0.875 explicit dopant test; gamma_stable
+4_MACE_step2_novel,janus214_SrSrCuO2ClCl,Sr2Cu(ClO)2,known_or_mp,Cu,0.0,2.515,179.8 (2x2=True),2487.2,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_SrSrCuO2BrBr,Sr2Cu(BrO)2,known_or_mp,Cu,0.0,1.678,179.84 (2x2=True),2585.4,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_CaCaCuO2BrBr,Ca2Cu(BrO)2,known_or_mp,Cu,0.0,1.681,179.71 (2x2=True),1829.1,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_SrSrAgO2BrCl,Sr2AgBrClO2,0_prior_art_candidate,Ag,0.0,1.478,162.12 (2x2=True),877.5,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_SrSrAgO2BrBr,Sr2Ag(BrO)2,0_prior_art_candidate,Ag,0.0,1.567,162.62 (2x2=True),982.5,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaSrAgO2ClBr,BaSrAgBrClO2,0_prior_art_candidate,Ag,0.0126,1.34,178.63 (2x2=True),1395.9,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_CaSrCuO2BrBr,SrCaCu(BrO)2,0_prior_art_candidate,Cu,0.0158,1.655,179.45 (2x2=True),2954.5,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaCuO2ClCl,Ba2Cu(ClO)2,known_or_mp,Cu,0.0177,1.961,179.92 (2x2=True),1731.1,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaCuO2BrCl,Ba2CuBrClO2,0_prior_art_candidate,Cu,0.018,1.816,177.31 (2x2=True),1648.8,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaCuO2BrBr,Ba2Cu(BrO)2,known_or_mp,Cu,0.0181,1.73,179.85 (2x2=True),1598.8,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaSrCuO2BrBr,BaSrCu(BrO)2,0_prior_art_candidate,Cu,0.0252,1.754,176.44 (2x2=True),1699.7,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaCuO2FF,Ba2Cu(OF)2,known_or_mp,Cu,0.0272,2.239,179.87 (2x2=True),2995.3,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,ch214_Ba2CuSe2Br2,Ba2Cu(SeBr)2,0_prior_art_candidate,Cu,0.0274,0.769,179.43 (2x2=True),2359.4,,,,,,,,,,,MACE_only,,,,chalco_214
+4_MACE_step2_novel,janus214_BaSrCuO2ClCl,BaSrCu(ClO)2,0_prior_art_candidate,Cu,0.0282,2.203,177.05 (2x2=True),1826.0,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaSrCuO2ClBr,BaSrCuBrClO2,0_prior_art_candidate,Cu,0.0288,2.1,176.23 (2x2=True),1770.9,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,ch214_Ba2AgSe2Br2,Ba2Ag(SeBr)2,0_prior_art_candidate,Ag,0.0308,0.966,166.07 (2x2=False),1876.5,,,,,,,,,,,MACE_only,,,,chalco_214
+4_MACE_step2_novel,janus214_BaBaCuO2BrF,Ba2CuBrO2F,0_prior_art_candidate,Cu,0.0404,1.527,177.48 (2x2=True),2652.5,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaCuO2ClF,Ba2CuClO2F,0_prior_art_candidate,Cu,0.0415,1.82,177.81 (2x2=True),2471.2,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_SrSrCuO2ClF,Sr2CuClO2F,0_prior_art_candidate,Cu,0.0418,1.966,178.79 (2x2=True),2142.6,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaAgO2BrF,Ba2AgBrO2F,0_prior_art_candidate,Ag,0.046,1.455,174.72 (2x2=True),1399.7,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_SrSrCuO2BrF,Sr2CuBrO2F,0_prior_art_candidate,Cu,0.0466,1.838,177.58 (2x2=True),2472.8,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaBaAgO2ClF,Ba2AgClO2F,0_prior_art_candidate,Ag,0.0535,1.603,173.35 (2x2=True),1568.9,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,ch214_Sr2CuS2Br2,Sr2Cu(SBr)2,0_prior_art_candidate,Cu,0.0556,-0.199,179.54 (2x2=True),1468.8,,,,,,,,,,,MACE_only,,,,chalco_214
+4_MACE_step2_novel,janus214_BaSrCuO2FF,BaSrCu(OF)2,0_prior_art_candidate,Cu,0.0563,0.805,179.74 (2x2=True),1798.0,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,ch214_Ba2AgS2Cl2,Ba2Ag(SCl)2,0_prior_art_candidate,Ag,0.0567,1.375,176.44 (2x2=True),2122.4,,,,,,,,,,,MACE_only,,,,chalco_214
+4_MACE_step2_novel,janus214_BaSrCuO2FCl,BaSrCuClO2F,0_prior_art_candidate,Cu,0.0715,2.182,176.67 (2x2=True),1517.2,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,janus214_BaCaCuO2BrBr,BaCaCu(BrO)2,0_prior_art_candidate,Cu,0.0777,1.69,176.99 (2x2=True),1813.0,,,,,,,,,,,MACE_only,,,,janus_214
+4_MACE_step2_novel,ch214_BaSrCuS2BrCl,BaSrCuS2BrCl,0_prior_art_candidate,Cu,0.0794,0.716,179.05 (2x2=True),1952.5,,,,,,,,,,,MACE_only,,,,chalco_214
+5_MACE_ag_inventor,iod214_BaBaAgO2ClI,Ba2AgIClO2,0_prior_art_candidate,Ag,0.0,1.351,178.38 (2x2=True),1791.1,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,iod214_BaBaAgO2BrI,Ba2AgIBrO2,0_prior_art_candidate,Ag,0.0,1.338,179.41 (2x2=True),1427.3,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,iod214_BaBaAgO2I2,Ba2Ag(IO)2,0_prior_art_candidate,Ag,0.0,1.251,179.63 (2x2=True),1475.6,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,biAg_BaSrSrAg2O4BrBr,BaSr2Ag2(BrO2)2,0_prior_art_candidate,Ag,0.0034,0.769,173.41 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_SrSrSrAg2O4BrCl,Sr3Ag2BrClO4,0_prior_art_candidate,Ag,0.011,0.895,171.68 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaBaCaAg2O4BrBr,Ba2CaAg2(BrO2)2,0_prior_art_candidate,Ag,0.0189,0.423,174.0 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaSrSrAg2O4BrCl,BaSr2Ag2BrClO4,0_prior_art_candidate,Ag,0.025,0.887,172.46 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_SrSrCaAg2O4BrBr,Sr2CaAg2(BrO2)2,0_prior_art_candidate,Ag,0.0315,0.355,172.16 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_SrSrSrAg2O4ClCl,Sr3Ag2(ClO2)2,0_prior_art_candidate,Ag,0.0317,1.031,170.56 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaBaCaAg2O4BrCl,Ba2CaAg2BrClO4,0_prior_art_candidate,Ag,0.0321,0.435,172.96 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaSrSrAg2O4ClCl,BaSr2Ag2(ClO2)2,0_prior_art_candidate,Ag,0.0379,0.924,171.26 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaSrCaAg2O4BrBr,BaSrCaAg2(BrO2)2,0_prior_art_candidate,Ag,0.0424,0.231,172.91 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaBaCaAg2O4ClCl,Ba2CaAg2(ClO2)2,0_prior_art_candidate,Ag,0.0448,0.457,172.07 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,iod214_SrSrAgO2I2,Sr2Ag(IO)2,0_prior_art_candidate,Ag,0.0505,1.189,179.3 (2x2=True),527.4,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,biAg_SrSrCaAg2O4BrCl,Sr2CaAg2BrClO4,0_prior_art_candidate,Ag,0.0514,0.416,171.28 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,iod214_BaSrAgO2I2,BaSrAg(IO)2,0_prior_art_candidate,Ag,0.0547,1.309,179.46 (2x2=True),1225.9,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,biAg_BaBaSrAg2O4BrF,Ba2SrAg2BrO4F,0_prior_art_candidate,Ag,0.0557,0.809,173.77 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,iod214_SrSrAgO2BrI,Sr2AgIBrO2,0_prior_art_candidate,Ag,0.0595,1.436,176.88 (2x2=True),374.6,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,biAg_BaSrCaAg2O4BrCl,BaSrCaAg2BrClO4,0_prior_art_candidate,Ag,0.0631,0.235,172.11 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_BaBaSrAg2O4ClF,Ba2SrAg2ClO4F,0_prior_art_candidate,Ag,0.0675,0.862,172.47 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,biAg_SrSrCaAg2O4ClCl,Sr2CaAg2(ClO2)2,0_prior_art_candidate,Ag,0.0683,0.494,170.35 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,iod214_BaSrAgO2BrI,BaSrAgIBrO2,0_prior_art_candidate,Ag,0.0685,1.503,176.63 (2x2=True),1383.3,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,iod214_SrSrAgO2ClI,Sr2AgIClO2,0_prior_art_candidate,Ag,0.0748,1.364,176.35 (2x2=True),346.5,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+5_MACE_ag_inventor,biAg_BaSrCaAg2O4ClCl,BaSrCaAg2(ClO2)2,0_prior_art_candidate,Ag,0.0752,0.378,171.2 (2x1=True),,,,,,,,,,,,MACE_only,,,,ca_bilayer_ag
+5_MACE_ag_inventor,iod214_BaBaAgO2FI,Ba2AgIO2F,0_prior_art_candidate,Ag,0.08,1.301,174.49 (2x2=True),1420.4,,,,,,,,,,,MACE_only,,,,Iodide AgI redox risk; hal_214_extra
+6_Catalog_queued,ndnio2,NdNiO2,known_or_mp,Ni,0.0,2.959509601604611,,,,,,,,,,,,,queued_for_DFT,,,,Experimental infinite-layer nickelate parent (Tc~15K doped)
+6_Catalog_queued,la2cuo4,La2CuO4,known_or_mp,Cu,0.0,3.159,,,,,,,,,,,,,queued_for_DFT,,,,Experimental 214 cuprate parent (Tc~38K doped)
+6_Catalog_queued,baago2,BaAgO2,known_or_mp,Ag,0.0,2.532,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.000 gamma=+2.53 THz d9 silverate
+6_Catalog_queued,srago2,SrAgO2,known_or_mp,Ag,0.0,1.997,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.000 gamma=+2.00 THz d9 silverate
+6_Catalog_queued,srcuo2,SrCuO2,known_or_mp,Cu,0.0,4.019,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.000 infinite-layer CuO2
+6_Catalog_queued,basmcubo5,BaSmCuBO5,known_or_mp,Cu,0.0016954971666738317,1.63,,,,,,,,,,,,,queued_for_DFT,,,,"Theoretical MP hull=0.002 borate cuprate (18 atoms, heavier CPU)"
+6_Catalog_queued,linih2,LiNiH2,known_or_mp,Ni,0.0038889700000002136,8.067,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.004 gamma=+8.07 THz hydride (watch IAE/dz2 crossing)
+6_Catalog_queued,ca2cuo2cl2,Ca2Cu(ClO)2,known_or_mp,Cu,0.011,2.944,,,,,,,,,,,,,queued_for_DFT,,,,Experimental oxychloride cuprate parent (Tc~28-43K doped)
+6_Catalog_queued,ba2cus2br2,Ba2Cu(SBr)2,known_or_mp,Cu,0.012868401428572263,1.788,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.013 gamma=+1.79 THz flat CuS2-Br sheet
+6_Catalog_queued,ca2cuo2f2,Ca2Cu(OF)2,known_or_mp,Cu,0.015,3.637,,,,,,,,,,,,,queued_for_DFT,,,,"Known oxyfluoride cuprate (hull=0.015, gamma=+3.64 THz)"
+6_Catalog_queued,cacuo2,CaCuO2,known_or_mp,Cu,0.015604196666667569,3.146,,,,,,,,,,,,,queued_for_DFT,,,,Experimental infinite-layer cuprate parent
+6_Catalog_queued,ba2ago2f2,Ba2Ag(OF)2,0_prior_art_candidate,Ag,0.0552,-1.434,,,,,,,,,,,,,queued_for_DFT,,,,Metastable hull=0.0552 soft_tilt (-1.43 THz)
+6_Catalog_queued,pb2ago2cl2,AgPb2(ClO)2,0_prior_art_candidate,Ag,0.0784,0.99,,,,,,,,,,,,,queued_for_DFT,,,,Novel hull=0.0784 (note: 150 deg buckling in 2x2x1 check)
+6_Catalog_queued,la2auo4,La2AuO4,known_or_mp,Au,0.09279821357141582,0.424,,,,,,,,,,,,,queued_for_DFT,,,,Theoretical MP hull=0.093 gamma=+0.42 THz gold 214 analog
