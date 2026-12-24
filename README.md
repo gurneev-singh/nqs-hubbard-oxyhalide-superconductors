@@ -9,6 +9,7 @@
 ![Code License: MIT](https://img.shields.io/badge/Code-MIT-green)
 ![Manuscript & Data: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Preprint-CC%20BY%204.0-lightgrey)
 ![Compute Budget: $0](https://img.shields.io/badge/Cloud%20Budget-%240-orange)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25609628.svg)](https://doi.org/10.5281/zenodo.25609628)
 
 [Read the Full Preprint (`PREPRINT.md`)](PREPRINT.md) · [Math & Model Theory (`THEORY.md`)](THEORY.md) · [Top-8 Synthesis Table](data/stage5b/ip_pack/CANDIDATES_MASTER_TABLE.md) · [Full 91-Candidate CSV](data/stage5b/stage5b_master_candidates.csv)
 
@@ -104,4 +105,4 @@ python scripts/export_stage5b_ip_pack.py
 
 * **Author:** Gurneev Singh — Independent Researcher, Uttar Pradesh, India (`singh.gurneev140@gmail.com`)
 * **License:** Code (`src/`, `scripts/`, `notebooks/`) is released under the **MIT License**; manuscripts (`PREPRINT.md`, `THEORY.md`) and curated crystallographic/XRD datasets (`data/stage5b/`) are released under **CC BY 4.0** (see [LICENSE](LICENSE)).
-* **Citation:** Once linked with Zenodo (`v1.0.0`), insert the permanent DOI (`10.5281/zenodo.xxxxxxx`) here.
+* **Citation:** Gurneev Singh (2026). *NQS-Hubbard: Zero-Budget Discovery of Layered Cu²⁺ & Ag²⁺ Oxyhalide Superconductor Candidates* (`v1.0.0`). Zenodo. https://doi.org/10.5281/zenodo.25609628

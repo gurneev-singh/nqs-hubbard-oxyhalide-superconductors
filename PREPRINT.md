@@ -1,7 +1,8 @@
 # Ab-Initio and Neural-Quantum-State Discovery of Zero-Prior-Art Layered Copper and Silver Oxyhalides Approaching the Cuprate Pairing Regime
 
 **Author:** Gurneev Singh *(Independent Researcher, Uttar Pradesh, India — Computational Materials & Quantum Many-Body Discovery)*  
-**Status:** Open-Science Preprint Draft (`Computational Discovery Complete; Experimental Collaboration Sought`)
+**DOI:** [10.5281/zenodo.25609628](https://doi.org/10.5281/zenodo.25609628) (`v1.0.0`, archived on CERN Zenodo)  
+**Status:** Open-Science Preprint (`Computational Discovery Complete; Experimental Collaboration Sought`)
 
 ---
 
